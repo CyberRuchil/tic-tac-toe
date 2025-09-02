@@ -34,7 +34,7 @@ def game()->dict:
     while True:
         try:
             position = int(input('Enter a number from 1 to 9 to place your mark:'))
-            if game_moves.get(position)== 'X' or game_moves.get(position)== 'O' and position in range(1,10):
+            if position in range(1, 10) and game_moves.get(position) in ('X', 'O'):
                 print('Box already filled. Choose another position')
 
             elif position not in range(1,10):
