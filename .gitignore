@@ -1,0 +1,18 @@
+# Ignore Python bytecode
+__pycache__/
+*.pyc
+
+# Ignore VS Code files
+.vscode/
+
+# Ignore log files
+*.log
+
+# Ignore virtual environment
+venv/
+
+# Ignore IDE configuration files
+.idea/
+
+# Ignore environment variable files (like .env)
+.env
